@@ -1,0 +1,74 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Jade Plane",
+    "slug": "jade-plane",
+    "genre": "utility",
+    "seed": 851034278,
+    "os_target": "all",
+    "edition": "rust-web",
+    "language": "rust",
+    "components": {
+      "core": {
+        "slot": "core",
+        "id": "batch_renamer",
+        "name": "Batch Renamer",
+        "desc": "Normalize file names with an optional prefix"
+      },
+      "pipeline": {
+        "slot": "pipeline",
+        "id": "report_export",
+        "name": "JSON Report Exporter",
+        "desc": "Emit structured execution summaries"
+      },
+      "style": {
+        "slot": "style",
+        "id": "serif",
+        "name": "Editorial",
+        "desc": "Book-like serif type and calm spacing",
+        "extra": {
+          "font": "Georgia, \"Times New Roman\", serif",
+          "pad": "18px",
+          "radius": "8px",
+          "weight": "600"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "ice_console",
+        "name": "Ice Console",
+        "desc": "Cyan on midnight teal",
+        "extra": {
+          "accent": "#67E8F9",
+          "bg": "#0C1A24",
+          "danger": "#FDA4AF",
+          "text": "#DDF8FC"
+        }
+      }
+    },
+    "params": {
+      "hue_shift": 5,
+      "name_max": 46,
+      "notes_limit": 13,
+      "poll_ticks": 4,
+      "tone_shift": -2
+    },
+    "description": "Jade Plane is a small tool built in Rust for one job: Batch Renamer. Results go through JSON Report Exporter, and nothing on disk changes until you tick the box or pass --apply. It opens in a browser window, also works from the terminal, has no dependencies and is covered by tests."
+  },
+  "fingerprint": "fe93dce80ab485aaa0eb31b7afe6285db6adc25efa8fadbab1d6da197961ba63",
+  "files": [
+    "Cargo.toml",
+    "src/lib.rs",
+    "src/main.rs",
+    "tests/cli.rs",
+    "README.md",
+    "src/gui.rs",
+    "src/app.rs",
+    "assets/index.html",
+    "tests/gui.rs",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
